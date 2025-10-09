@@ -13,6 +13,7 @@
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
     "@playwright/test": "^1.54.2",
+    "@prisma/client": "^6.17.0",
     "@radix-ui/react-accordion": "^1.2.0",
     "@radix-ui/react-alert-dialog": "^1.1.1",
     "@radix-ui/react-aspect-ratio": "^1.1.0",
@@ -80,7 +81,7 @@
     "@rollup/rollup-win32-x64-msvc": "^4.52.2",
     "@swc/core-win32-x64-msvc": "^1.13.19",
     "@tailwindcss/typography": "^0.5.15",
-    "@types/node": "^22.5.5",
+    "@types/node": "^22.18.8",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
     "@vitejs/plugin-react-swc": "^3.5.0",
@@ -91,9 +92,27 @@
     "globals": "^15.9.0",
     "lovable-tagger": "^1.1.7",
     "postcss": "^8.4.47",
+    "prisma": "^6.17.0",
     "tailwindcss": "^3.4.11",
-    "typescript": "^5.5.3",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
     "typescript-eslint": "^8.0.1",
     "vite": "^5.4.1"
-  }
+  },
+  "description": "**URL**: https://lovable.dev/projects/c623e2ff-fc7d-4182-9ba6-2148cd1653c1",
+  "main": "eslint.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MEE-POONG/dashboard-seed.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MEE-POONG/dashboard-seed/issues"
+  },
+  "homepage": "https://github.com/MEE-POONG/dashboard-seed#readme"
 }
