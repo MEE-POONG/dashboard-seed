@@ -1,0 +1,6 @@
+@echo off
+echo Starting Backend Server and Frontend...
+start cmd /k "npm run dev:server"
+timeout /t 2 /nobreak > nul
+start cmd /k "npm run dev"
+echo Both servers starting...
